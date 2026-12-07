@@ -194,20 +194,6 @@ const projects = [
       { label: 'Lucide React', color: '#FD3E3E' }
     ],
   },{
-    name: 'The Chef', color: '#FF6E6E',
-    link: 'https://the-chef-etgdhqwpf-w1iiis-projects.vercel.app',
-    image: '/thechef.png',
-    description: 'An AI-powered recipe and meal planning app. Tell it what ingredients you have, and it generates recipes, nutritional info, and a full weekly meal plan.',
-    features: [
-      'Ingredient-based Recipe Generation — AI suggests recipes from available items',
-      "AI-generated recipes using Groq's Llama model",
-      'Instant recipe suggestions with title, ingredients list, and step-by-step instructions',
-    ],
-    tech: [
-      { label: 'React', color: '#61DAFB' }, { label: 'Node.js', color: '#339933' },
-      { label: 'Javascript', color: '#F7DF1E' } 
-    ],
-  },{
     name: 'Akawnt', color: '#FF6E6E',
     link: 'https://github.com/w1iii/akawnt',
     image: '/akawnt.png',
@@ -246,24 +232,7 @@ const projects = [
       { label: 'Node.js 20', color: '#DC382D' }, { label: 'Laravel Backend', color: '#FD3E3E' },
       { label: 'MySQL 8+', color: '#336791' }
     ],
-  },{
-    name: 'Campus Connect', color: '#FF6E6E',
-    link: 'https://campusconnectbcd.onrender.com',
-    image: '/campusconnect.png',
-    description: 'A campus community platform connecting students, faculty, and staff. Enables real-time communication, event discovery, and resource sharing across departments.',
-    features: [
-      'Real-time messaging with Socket.io',
-      'Automatic partner matching with cross-school preference',
-      'Reconnection handling',
-      'Partner disconnection detection',
-    ],
-    tech: [
-      { label: 'React', color: '#61DAFB' }, { label: 'Node.js', color: '#339933' },
-      { label: 'Express', color: '#cccccc' }, { label: 'MongoDB', color: '#47A248' },
-      { label: 'Socket.io', color: '#999999' }, { label: 'JWT', color: '#D63AFF' },
-    ],
-  },
-]
+  }]
 
 const certifications = [
   {
