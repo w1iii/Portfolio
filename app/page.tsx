@@ -194,28 +194,6 @@ const projects = [
       { label: 'Lucide React', color: '#FD3E3E' }
     ],
   },{
-    name: 'Akawnt', color: '#FF6E6E',
-    link: 'https://github.com/w1iii/akawnt',
-    image: '/akawnt.png',
-    description: 'Akawnt is a web-based job application and administration management system built for the Akawnt accounting firm. It provides a complete workflow for managing job applications - from initial submission through hiring - with separate portals for job applicants and administrators.', 
-    features: [
-      'Online Application Form - Submit job applications via web form with resume upload (PDF, DOC, DOCX - max 5MB)',
-      'Email Notifications - Automatic email notifications for application status changes (accepted/declined)',
-      'Applicant Portal	Secure - login portal for accepted applicants to view their application status and profile',
-      'Personal Dashboard - View profile, application details, and access personal tools',
-      'Admin Dashboard - Central dashboard with application statistics and overview',
-      'Application Management -	Search, filter, and manage applications with actions to accept, decline, or mark as reviewing',
-      'Whitelist-Based Registration	- Restricted admin registration - only pre-approved emails can create administrator accounts',
-      'Employee Management - Full CRUD operations for managing administrators and employees',
-      'Reports Export - Export data to Excel and PDF formats for record-keeping',
-      'Support System - Handle support requests and inquiries from employees',
-    ],
-    tech: [
-      { label: 'PHP 8.1+', color: '#ffffff' }, { label: 'Laravel 10.x', color: '#FF6E6E' },
-      { label: 'MySQL/SQlite', color: '#FA9A9A' }, { label: 'maatwebsite/excel', color: '#339933' },
-      { label: 'dompdf', color: '#DC382D' }, { label: 'Larvel sanctum', color: '#FD3E3E' },
-    ],
-  },{
     name: 'iSuggest', color: '#FF6E6E',
     link: 'https://github.com/w1iii/iSuggest', 
     image: '/iSuggest.png',
