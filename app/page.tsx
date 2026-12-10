@@ -61,6 +61,23 @@ const recentWin = {
 
 const projects = [
   {
+    name: 'Course', color: '#FF6E6E',
+    link: 'https://course-pilot-pi.vercel.app',
+    image: '/coursepilot.webp',
+    description: 'CoursePilot brings Canvas assignments, deadlines, and announcements into one dashboard. Its AI assistant cites course materials in its answers and turns modules into quizzes and flashcards.',
+    features: [
+      'Canvas course, assignment, and announcement sync',
+      'Deadline change detection and task prioritization',
+      'Course-specific AI answers with source citations',
+      'Module-based study packs with quizzes, flashcards, and saved practice sessions',
+    ],
+    tech: [
+      { label: 'Next.js 15', color: '#ffffff' }, { label: 'TypeScript', color: '#3178C6' },
+      { label: 'Supabase', color: '#3ECF8E' }, { label: 'FastAPI', color: '#009688' },
+      { label: 'pgvector', color: '#336791' }, { label: 'Canvas LMS API', color: '#FF6E6E' },
+    ],
+  },
+  {
     name: 'VAMOS After Dark', color: '#FF6E6E',
     link: 'https://www.vamos-afterdark.live',
     image: '/vamos.jpg',
